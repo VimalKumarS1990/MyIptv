@@ -3879,3 +3879,113 @@ https://aka-live1050.delivery.roku.com/417eefa0-3d94-478a-932b-5747d4fbdd4b/t2-o
 https://jmp2.uk/stvp-US700005ID
 #EXTINF:-1 tvg-id="ac0caef9123a35df3b884b139340a597" tvg-name="CW Presents WWE NXT" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/ac0caef9123a35df3b884b139340a597/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1783457806003_cw_presents_wwe_nxt_logo_hud.png" group-title="Sports",CW Presents WWE NXT
 https://jmp2.uk/rok-ac0caef9123a35df3b884b139340a597.m3u8
+#EXTINF:-1 tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Sports",[WWE] Friday Night SmackDown (iSTRMEAST)
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/61171?ad=111
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/61171/load-playlist
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/atone77721/LiveGames/refs/heads/main/logos/PPV.png" group-title="Sports",WWE RAW (OCT 27 @ 08:00 AM PHT)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://roxiestreams.info/wwe-streams
+#EXTVLCOPT:http-origin=https://roxiestreams.info
+https://admin2.formaturamaxi.com.br/wwe.m3u8
+#EXTINF:-1 tvg-logo="https://img.iptvmate.net/8b9cd64b1fb3941fbbadb6de68a26652.png" group-title="Sports",WWE net. (9a497d11)
+https://ch.iptvmate.net/9a497d111b7bfc32254b0e5dafb278b9.m3u8
+#EXTINF:-1 tvg-logo="https://img.iptvmate.net/8b9cd64b1fb3941fbbadb6de68a26652.png" group-title="Sports",WWE net. (58780136)
+https://ch.iptvmate.net/587801362112a4eec45519fdb0f27f16.m3u8
+#EXTINF:-1 group-title="Sports",WWE HD US
+https://ch.iptvmate.net/39376ddb78cada04dac10a03bad6d1ea.m3u8
+#EXTINF:-1 group-title="Sports",WWE US
+https://ch.iptvmate.net/be9d13039a52708121a799aab3aa2320.m3u8
+#EXTINF:-1 group-title="Sports",WWE NETWORK HD US
+https://ch.iptvmate.net/f956f5b992379d0ff0ae2a8583b6b2d2.m3u8
+#EXTINF:-1 group-title="Sports",USA: WWE (2841519b)
+https://ch.iptvmate.net/2841519b644ce1d2bd51ff6fb2621a56.m3u8
+#EXTINF:-1 group-title="Sports",WWE net. (16bbf823)
+https://ch.iptvmate.net/16bbf823420f02cad0a8f7b130d85223.m3u8
+#EXTINF:-1 group-title="Sports",USA| WWE HD (d1b3fc59)
+https://ch.iptvmate.net/d1b3fc59e1dc9489765ac0fd81f1ea27.m3u8
+#EXTINF:-1 group-title="Sports",USA | WWE NETWORK HD 1080P
+https://ch.iptvmate.net/5eda69313eee0f32af60eebd45ddfcd3.m3u8
+#EXTINF:-1 group-title="Sports",PPV | WWE ELIMINATION HD 1080P 1
+https://ch.iptvmate.net/e76da15e895b570b6dac58d72b8c9eac.m3u8
+#EXTINF:-1 group-title="Sports",PPV | WWE ELIMINTION  HD 1080P 2
+https://ch.iptvmate.net/67abf244b2fc90d9396ee87daaa6e585.m3u8
+#EXTINF:-1 group-title="Sports",PPV | WWE ELIMINATION  HD 1080P 2
+https://ch.iptvmate.net/b6633833671cb110a75db4cc95882de7.m3u8
+#EXTINF:-1 group-title="Sports",PPV | WWE ELIMINATION  HD 1080P 3
+https://ch.iptvmate.net/521c791b53b4970703d6c30809fab5c5.m3u8
+#EXTINF:-1 group-title="Sports",PPV | WWE  ELIMINATION 1080P HD 4
+https://ch.iptvmate.net/828971c2b46d25446fe1559bf876bec4.m3u8
+#EXTINF:-1 group-title="Sports",PPV | WWE ELIMINATION  HD 1080P 5
+https://ch.iptvmate.net/fd8419e58a4aba4976f20f0d6241d3d2.m3u8
+#EXTINF:-1 group-title="Sports",|IT| SKY SPORT WWE HD (f4e45d66)
+https://ch.iptvmate.net/f4e45d667d71d8d0992a17043a949a4c.m3u8
+#EXTINF:-1 group-title="Sports",|USA| WWE HD (3f4928e4)
+https://ch.iptvmate.net/3f4928e42ed4febcd18d560ce810ca1b.m3u8
+#EXTINF:-1 group-title="Sports",|IT| SKY SPORT WWE HD (9ca47598)
+https://ch.iptvmate.net/9ca4759867fb35d17a5c3e3661695608.m3u8
+#EXTINF:-1 group-title="Sports",|USA| WWE HD (0b685ae9)
+https://ch.iptvmate.net/0b685ae9fcea17d0124fd1de536f7c6c.m3u8
+#EXTINF:-1 tvg-logo="https://img.iptvmate.net/8b9cd64b1fb3941fbbadb6de68a26652.png" group-title="Sports",WWE net. (acfddf63)
+https://ch.iptvmate.net/acfddf63dd47abe891f80b7fa2a7adad.m3u8
+#EXTINF:-1 group-title="Sports",IT| SKY SPORT WWE HD (1d2bb7ff)
+https://ch.iptvmate.net/1d2bb7ff37236da47ef225e45149deff.m3u8
+#EXTINF:-1 group-title="Sports",USA: WWE Network HD
+https://ch.iptvmate.net/9987e2747f0357ca7a68fd80fc65aac8.m3u8
+#EXTINF:-1 group-title="Sports",USA: WWE Network HD MYC
+https://ch.iptvmate.net/7fc3a636f472d40068042ac9f05abdf1.m3u8
+#EXTINF:-1 group-title="Sports",USA: WWE Network HD NXT
+https://ch.iptvmate.net/73ea825bd3026c47c2cb59577fa60e50.m3u8
+#EXTINF:-1 tvg-logo="https://img.iptvmate.net/8b9cd64b1fb3941fbbadb6de68a26652.png" group-title="Sports",WWE net. (82966d67)
+https://ch.iptvmate.net/82966d67c6d95df0a38db9ce04cba1e2.m3u8
+#EXTINF:-1 tvg-logo="https://img.iptvmate.net/8b9cd64b1fb3941fbbadb6de68a26652.png" group-title="Sports",WWE net. (668b3a7c)
+https://ch.iptvmate.net/668b3a7ca906db40bbc447edd2ad9fbd.m3u8
+#EXTINF:-1 group-title="Sports",WWE net. (7213dea7)
+https://ch.iptvmate.net/7213dea7334fc459bd79dcb940d5ce42.m3u8
+#EXTINF:-1 group-title="Sports",WWE net. (3fa79e94)
+https://ch.iptvmate.net/3fa79e94536f0df06baad52d79ae5db8.m3u8
+#EXTINF:-1 group-title="Sports",WWE net. (4a81b3b4)
+https://ch.iptvmate.net/4a81b3b4f2bc36a7de3334efbe2390d2.m3u8
+#EXTINF:-1 group-title="Sports",USA| WWE HD (67d064fb)
+https://ch.iptvmate.net/67d064fb7b748938c7f869fd2e48ad92.m3u8
+#EXTINF:-1 group-title="Sports",|USA| WWE HD (5ca2ce38)
+https://ch.iptvmate.net/5ca2ce38e21c4d8232a83a39b233556a.m3u8
+#EXTINF:-1 group-title="Sports",US: WWE HD
+https://ch.iptvmate.net/d1548a8a8cdf90545e0324ae66d6aab1.m3u8
+#EXTINF:-1 group-title="Sports",WWE Network
+https://ch.iptvmate.net/953c5dd9731aba03f8d9bd686bb54bc5.m3u8
+#EXTINF:-1 group-title="Sports",UK: WWE Raw Network
+https://ch.iptvmate.net/2c9bb4c5158ca2ce47f7f81d2aa717ab.m3u8
+#EXTINF:-1 group-title="Sports",UK: WWE Raw Network HD
+https://ch.iptvmate.net/afb46ab02bb87a40424fa0f942720307.m3u8
+#EXTINF:-1 group-title="Sports",|USA| WWE HD (a61dab2a)
+https://ch.iptvmate.net/a61dab2acd003eb172de5cf630fdc2bd.m3u8
+#EXTINF:-1 group-title="Sports",Sky Primafila WWE HD IT
+https://ch.iptvmate.net/1b171e9facb2858915a5106683a1578e.m3u8
+#EXTINF:-1 group-title="Sports",USA: WWE (2bda624d)
+https://ch.iptvmate.net/2bda624de9e13f661ada0483422074a1.m3u8
+#EXTINF:-1 group-title="Sports",OSN WWE HD ARB
+https://ch.iptvmate.net/7496a5652bc884ab185ee5bfb1743acd.m3u8
+#EXTINF:-1 group-title="Sports",US: WWE Network UHD
+https://ch.iptvmate.net/18341e52d6b05ec1bff7f08f01e9f1e9.m3u8
+#EXTINF:-1 group-title="Sports",IT| SKY SPORT WWE HD (877d0e98)
+https://ch.iptvmate.net/877d0e98e509c3ee32042f3095db2dd0.m3u8
+#EXTINF:-1 group-title="Sports",|IT| SKY SPORT WWE HD (a6bd8e38)
+https://ch.iptvmate.net/a6bd8e387edc9a4d2b9f2ad23fb4328a.m3u8
+#EXTINF:-1 group-title="Sports",|USA| WWE HD (7b287d57)
+https://ch.iptvmate.net/7b287d57a4f2177c0b388ffc76a2069a.m3u8
+#EXTINF:-1 group-title="Sports",WWE HD
+https://ch.iptvmate.net/4eb24d3fd031fdc0799f104bd5891e5b.m3u8
+#EXTINF:-1 group-title="Sports",USA-WWE Network (1080)(M2)
+https://ch.iptvmate.net/b9f4047ed608201b546c95a6fea738b4.m3u8
+#EXTINF:-1 group-title="Sports",IT| SKY SPORT WWE HD (a47192f8)
+https://ch.iptvmate.net/a47192f80ae9dce44c1def3ae3c618c8.m3u8
+#EXTINF:-1 group-title="Sports",USA WWE
+https://ch.iptvmate.net/83b4cc61cbb89682ea61f802da2cc1d2.m3u8
+#EXTINF:-1 group-title="Sports",CA| WWE HD
+https://ch.iptvmate.net/55a79aa12ffbba32534223abae382eab.m3u8
+#EXTINF:-1 group-title="Sports",WWE HD CA
+https://ch.iptvmate.net/64f01dd3ad9a12f87968bd0b480846d6.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SmackDown%20Vs%20SmackDown.jpg" group-title="Sports",SmackDown Vs SmackDown - WWE SMACK+ HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/61171/load-playlist-multi?&.m3u8
