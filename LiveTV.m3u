@@ -415,8 +415,6 @@ https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8
 https://jmp2.uk/rok-fb8579bf16248ce630f42f129ed2e8d5.m3u8
 #EXTINF:-1 channel-id="64305451fc3be5947773c339-69d6d88b1790acff6189dea5" tvg-id="64305451fc3be5947773c339-69d6d88b1790acff6189dea5" tvg-chno="" tvg-name="AddictaTV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/377dc2cb-53dd-4034-84e1-125be2b086c0/2WHITEaddictaTV_Logo_Transparency-Backgroud-Official-Brand_1500x1000px.png" group-title="Entertainment",AddictaTV
 https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-69d6d88b1790acff6189dea5/?X-Plex-Token=5HDYSdausrhknGtrC9Ui
-#EXTINF:-1 tvg-id="AdultSwim.com.Cartoon.Network.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adult_Swim_2003_logo.svg/960px-Adult_Swim_2003_logo.svg.png" group-title="Entertainment",Adult Swim West [Not 24/7;Geo-blocked]
-https://turnerlive.warnermediacdn.com/hls/live/2023185/aswest/noslate/VIDEO_1_5128000.m3u8
 #EXTINF:-1 tvg-id="AjmanTV.ae@SD" tvg-logo="https://i.imgur.com/hVNIwgE.png" group-title="Entertainment",Ajman TV (1080p)
 https://cdn1.logichost.in/ajmantv/live/playlist.m3u8
 #EXTINF:-1 channel-id="USBD3300019OU-us" tvg-id="USBD3300019OU" tvg-chno="3698" tvg-name="All Babies Channel" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3300019OU_20260414T005500SQUARE.png" group-title="Entertainment",All Babies Channel
@@ -3977,8 +3975,6 @@ https://ch.iptvmate.net/9ca001a3f487b0da1f7bffd58fe20353.m3u8
 https://ch.iptvmate.net/8613a5a59c073e4ca17b48027027ef65.m3u8
 #EXTINF:-1 group-title="Cartoon Retro",TMNT 24/7
 https://ch.iptvmate.net/b156effc0e2ea38b544ceb7a1efc1938.m3u8
-#EXTINF:-1 group-title="Cartoon Retro",Adult Swim 24/7
-https://ch.iptvmate.net/4e476a633feaa42c3faea187af27d4b7.m3u8
 #EXTINF:-1 group-title="Cartoon Retro",Classic Toons 24/7
 https://ch.iptvmate.net/a9de30778ed9a8a05fa03494745475b0.m3u8
 #EXTINF:-1 group-title="Cartoon Retro",Dragonball Z  24/7
@@ -4143,8 +4139,6 @@ https://hls.botflix.tv/kids/index.m3u8
 http://181.78.121.15:8000/play/a00a/index.m3u8
 #EXTINF:-1 tvg-id="HappyKids.us" tvg-name="HappyKids" tvg-logo="https://i.imgur.com/cPrUCFw.png" group-title="Kids",HappyKids (576p)
 https://mumbai-edge.smartplaytv.in/HappyKids/index.m3u8
-#EXTINF:-1 group-title="Cartoon Retro" tvg-id="24.7.Dummy.us" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/adult-swim-ca.png?raw=true",Swim Rewind 24/7
-https://swimrewind.com/hls/stream.m3u8
 #EXTINF:-1 tvg-id="MeTV.Toons.us2" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/me-tv-toons-us.png?raw=true" group-title="Cartoon Retro",METV TOONS
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -4192,18 +4186,10 @@ https://ec48e468.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEdfQU
 https://27d04f2ffe5446e6be4a4a49cf799af7.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG_KidsTV/playlist.m3u8
 #EXTINF:-1 channel-id="US400002PS-us" tvg-id="US400002PS" tvg-chno="2605" tvg-name="Animation+" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US400002PS_20250902T225851SQUARE.png" group-title="Kids",Animation+
 https://jmp2.uk/stvp-US400002PS
-#EXTINF:-1 tvg-id="Adult.Swim.ca2" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/canada/adult-swim-ca.png?raw=true" group-title="Kids",Adult Swim (CA)
-#KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=11111111111111118111000000000000:9739a3252d6862add482841c1445fee0
 https://lott-web-opus.cdn.avp.telus.net/232006004039/vxfmt=dp/manifest.mpd?device_profile=dashvmx
-#EXTINF:-1 tvg-id="Cartoon.Network.HD.us2" tvg-name="Adult Swim East 720p (D)" group-title="Kids" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/misc/vod/cartoon-network-adult-swim-vod-us.png?raw=true",Adult Swim East 720p (D)
-https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_5128000.m3u8
-#EXTINF:-1 tvg-id="Cartoon.Network.HD.us2" tvg-name="Adult Swim East 360p (D)" group-title="Kids" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/misc/vod/cartoon-network-adult-swim-vod-us.png?raw=true",Adult Swim East 360p (D)
-https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_3_1928000.m3u8
-#EXTINF:-1 tvg-id="Cartoon.Network.(Pacific).us2" tvg-name="Adult Swim West 360p (D)" group-title="Kids" tvg-logo="https://github.com/BuddyChewChew/My-Streams/blob/main/Logos/tv/cartoon-network-adult-swim-vod-us-west.png?raw=true",Adult Swim West 360p (D)
-https://turnerlive.warnermediacdn.com/hls/live/2023185/aswest/noslate/VIDEO_3_1928000.m3u8
 #EXTINF:-1 tvg-id="5f12136385bccc00070142ed" tvg-name="Anime - Pluto TV" tvg-logo="http://images.pluto.tv/channels/5f12136385bccc00070142ed/colorLogoPNG.png" group-title="Kids",Anime - Pluto TV
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5f12136385bccc00070142ed/master.m3u8?advertisingId={PSID}&appVersion=unknown&deviceDNT={TARGETOPT}&deviceId={PSID}&deviceLat=0&deviceLon=0&deviceMake=samsung&deviceModel=samsung&deviceType=samsung-tvplus&deviceVersion=unknown
 #EXTINF:0 tvg-country="US" tvg-logo="" group-title="Kids",Cartoon Network East (1080p)
@@ -4212,10 +4198,6 @@ https://fl2.moveonjoy.com/CARTOON_NETWORK/index.m3u8?checkedby:iptvcat.net
 https://livestream.pbskids.org/out/v1/00a3b9014fa54c40bee6ca68a104a8a4/mst.m3u8
 #EXTINF:-1 group-title="Kids", NickToons HD
 http://45.159.74.22/Boomerang/mono.m3u8
-#EXTINF:-1 tvg-id="AdultSwimMetalocalypse.us" tvg-logo="https://i.imgur.com/CaKq6Mt.png" group-title="Kids",Adult Swim Metalocalypse
-https://adultswim-vodlive.cdn.turner.com/live/metalocalypse/stream.m3u8
-#EXTINF:-1 group-title="Kids",AdultSwim Toonami (1080p)
-https://adultswim-vodlive.cdn.turner.com/live/toonami/stream.m3u8
 #EXTINF:-1  tvg-name="GFDNFRD" tvg-id="5e20b730f2f8d5003d739db7-6745dca72832b870acf5321f" tvg-logo="https://provider-static.plex.tv/epg/cms/production/87269d0e-0209-4bae-b5bc-aa42e2ba7aa5/Garfield_Friends_LogoColorRDX.png" group-title="Kids",9 Story Presents: Garfield and Friends
 https://epg.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-6745dca72832b870acf5321f.m3u8?X-Plex-Token=FwkvCmx3uzFc7eYkDe2m
 #EXTINF:-1 tvg-name="WBRA PBS Kids (1080p)" group-title="Kids",WBRA PBS Kids (1080p)
