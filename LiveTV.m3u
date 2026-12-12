@@ -978,7 +978,7 @@ https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-674f6a6cf445
 https://jmp2.uk/stvp-INBD13000043W
 #EXTINF:-1 tvg-id="AnimaxAsia.sg@Taiwan" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Animax.png/960px-Animax.png" group-title="Kids",Animax Asia Taiwan
 http://125.227.210.55:3056/VideoInput/play.ts
-#EXTINF:-1 channel-id="647f8d22a2fc3fadb4721685-686452b8fbd6d9b449de2be3" tvg-id="647f8d22a2fc3fadb4721685-686452b8fbd6d9b449de2be3" tvg-chno="" tvg-name="Anime 24/7" tvg-logo="https://provider-static.plex.tv/epg/cms/production/aa882b26-2283-430c-8e7f-8468227ad362/anime247_logo_dark_-_Jason_Hwang.png" group-title="Kids",Anime 24/7
+#EXTINF:-1 channel-id="647f8d22a2fc3fadb4721685-686452b8fbd6d9b449de2be3" tvg-id="647f8d22a2fc3fadb4721685-686452b8fbd6d9b449de2be3" tvg-chno="" tvg-name="Anime 24/7" tvg-logo="https://provider-static.plex.tv/epg/cms/production/aa882b26-2283-430c-8e7f-8468227ad362/anime247_logo_dark_-_Jason_Hwang.png" group-title="Cartoon Retro",Anime 24/7
 https://amg01923-amg01923c113-amgplt0019.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg01923-amg01923c113-amgplt0019/playlist.m3u8?GdprConsent=0&app_bundle=&app_cat=IAB1-22&app_domain=&app_name=&app_store_url=&app_version=%7B%7BAppVersion%7D%7D&coppa=0&device_make=&device_model=&did=&dnt=&gdpr=0&ifa_type=&network_name=tinykernel&us_privacy=1YN-
 #EXTINF:-1 channel-id="USAJ3504502A-us" tvg-id="USAJ3504502A" tvg-chno="3205" tvg-name="Anime All day" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ3504502A_20260421T141927SQUARE.png" group-title="Kids",Anime All day
 https://jmp2.uk/stvp-USAJ3504502A
@@ -3973,69 +3973,69 @@ https://ch.iptvmate.net/66877ecace65fe4076bbd7008dff6896.m3u8
 https://ch.iptvmate.net/edbcccb3909ccf14dd7c419382b7b264.m3u8
 #EXTINF:-1 group-title="Kids",USA | TEEN NICK HD
 https://ch.iptvmate.net/9ca001a3f487b0da1f7bffd58fe20353.m3u8
-#EXTINF:-1 group-title="Kids",TOM & JERRY 24/7
+#EXTINF:-1 group-title="Cartoon Retro",TOM & JERRY 24/7
 https://ch.iptvmate.net/8613a5a59c073e4ca17b48027027ef65.m3u8
-#EXTINF:-1 group-title="Kids",TMNT 24/7
+#EXTINF:-1 group-title="Cartoon Retro",TMNT 24/7
 https://ch.iptvmate.net/b156effc0e2ea38b544ceb7a1efc1938.m3u8
-#EXTINF:-1 group-title="Kids",Adult Swim 24/7
+#EXTINF:-1 group-title="Cartoon Retro",Adult Swim 24/7
 https://ch.iptvmate.net/4e476a633feaa42c3faea187af27d4b7.m3u8
-#EXTINF:-1 group-title="Kids",Classic Toons 24/7
+#EXTINF:-1 group-title="Cartoon Retro",Classic Toons 24/7
 https://ch.iptvmate.net/a9de30778ed9a8a05fa03494745475b0.m3u8
-#EXTINF:-1 group-title="Kids",Dragonball Z  24/7
+#EXTINF:-1 group-title="Cartoon Retro",Dragonball Z  24/7
 https://ch.iptvmate.net/e4d2d4533c01833ceeb2259361c6d92c.m3u8
-#EXTINF:-1 group-title="Kids",SpongeBob SquarePants 24/7
+#EXTINF:-1 group-title="Cartoon Retro",SpongeBob SquarePants 24/7
 https://ch.iptvmate.net/4bf911ab41f1f03b519e4c82ca5131e1.m3u8
-#EXTINF:-1 group-title="Kids",The Pink Panther 24/7
+#EXTINF:-1 group-title="Cartoon Retro",The Pink Panther 24/7
 https://ch.iptvmate.net/5bd0956f14b6615ab669d89cbdda8109.m3u8
-#EXTINF:-1 group-title="Kids",Batman Animated 24/7
+#EXTINF:-1 group-title="Cartoon Retro",Batman Animated 24/7
 https://ch.iptvmate.net/34974154ef057d6daa7beb0b84b46972.m3u8
-#EXTINF:-1 group-title="Kids",Dexter 24/7
+#EXTINF:-1 group-title="Cartoon Retro",Dexter 24/7
 https://ch.iptvmate.net/aef0fdf47e871c5728f5e374e040a0d2.m3u8
-#EXTINF:-1 group-title="Kids",Samurai Jack 24/7
+#EXTINF:-1 group-title="Cartoon Retro",Samurai Jack 24/7
 https://ch.iptvmate.net/2760f6bcde580723bccec4aa220824e9.m3u8
-#EXTINF:-1 group-title="Kids",24/7: Avatar | SD
+#EXTINF:-1 group-title="Cartoon Retro",24/7: Avatar | SD
 https://ch.iptvmate.net/560ba7397ba2b66dcc813477802cc61b.m3u8
-#EXTINF:-1 group-title="Kids",24/7: Batman the Animated Series | SD
+#EXTINF:-1 group-title="Cartoon Retro",24/7: Batman the Animated Series | SD
 https://ch.iptvmate.net/a68a37d6d36651c40bb3bd47e136c064.m3u8
-#EXTINF:-1 group-title="Kids",24/7: Dexter | SD
+#EXTINF:-1 group-title="Cartoon Retro",24/7: Dexter | SD
 https://ch.iptvmate.net/dbc80383fe73688dea97f47687c36b33.m3u8
-#EXTINF:-1 group-title="Kids",24/7: Dragon Ball Z | SD
+#EXTINF:-1 group-title="Cartoon Retro",24/7: Dragon Ball Z | SD
 https://ch.iptvmate.net/4eb99b16e65201f79e503ae69707d1ec.m3u8
-#EXTINF:-1 group-title="Kids",24/7: Looney Tunes | SD
+#EXTINF:-1 group-title="Cartoon Retro",24/7: Looney Tunes | SD
 https://ch.iptvmate.net/5237b7f3791c67394b5267d0fbc9d7b9.m3u8
-#EXTINF:-1 group-title="Kids",24/7: Pokemon | SD
+#EXTINF:-1 group-title="Cartoon Retro",24/7: Pokemon | SD
 https://ch.iptvmate.net/ab550e159b82350700c0af9bdbcc99b5.m3u8
-#EXTINF:-1 group-title="Kids",24/7: Popeye | SD
+#EXTINF:-1 group-title="Cartoon Retro",24/7: Popeye | SD
 https://ch.iptvmate.net/2c009f1be6e6e88caf73c0a989f79a46.m3u8
-#EXTINF:-1 group-title="Kids",24/7: Rugrats | SD
+#EXTINF:-1 group-title="Cartoon Retro",24/7: Rugrats | SD
 https://ch.iptvmate.net/8a96c955bb7fb35282c55605cae12274.m3u8
-#EXTINF:-1 group-title="Kids",24/7: Scooby Doo | SD
+#EXTINF:-1 group-title="Cartoon Retro",24/7: Scooby Doo | SD
 https://ch.iptvmate.net/d0ea26d0d5fc372b8281c4f65c290ce1.m3u8
-#EXTINF:-1 group-title="Kids",24/7: Spongebob Square Pants | SD
+#EXTINF:-1 group-title="Cartoon Retro",24/7: Spongebob Square Pants | SD
 https://ch.iptvmate.net/90e65589bf39ada2f8b39f5c9802e10d.m3u8
-#EXTINF:-1 group-title="Kids",24/7: The Batman | SD
+#EXTINF:-1 group-title="Cartoon Retro",24/7: The Batman | SD
 https://ch.iptvmate.net/cac7e1847c723a37a4f5bd93e64d3b5f.m3u8
-#EXTINF:-1 group-title="Kids",24/7: The Flintstones | SD
+#EXTINF:-1 group-title="Cartoon Retro",24/7: The Flintstones | SD
 https://ch.iptvmate.net/246dd83de477b5813a9fbec75ef6f02d.m3u8
-#EXTINF:-1 group-title="Kids",24/7: Tom And Jerry | SD
+#EXTINF:-1 group-title="Cartoon Retro",24/7: Tom And Jerry | SD
 https://ch.iptvmate.net/d2d4a5087c0da76f66f85ec579c4273a.m3u8
-#EXTINF:-1 group-title="Kids",24/7: Transformers | HD
+#EXTINF:-1 group-title="Cartoon Retro",24/7: Transformers | HD
 https://ch.iptvmate.net/bf64010f07896a25a7130b5b03809f02.m3u8
-#EXTINF:-1 group-title="Kids",24/7: X-Men Cartoon | SD
+#EXTINF:-1 group-title="Cartoon Retro",24/7: X-Men Cartoon | SD
 https://ch.iptvmate.net/0019fcd246f89cde37962da2d173ea01.m3u8
-#EXTINF:-1 group-title="Kids",24/7 | TOM & JERRY
+#EXTINF:-1 group-title="Cartoon Retro",24/7 | TOM & JERRY
 https://ch.iptvmate.net/ef9a3c2e11e7841a99969529aee761cb.m3u8
-#EXTINF:-1 group-title="Kids",24/7 The Flintstones
+#EXTINF:-1 group-title="Cartoon Retro",24/7 The Flintstones
 https://ch.iptvmate.net/419ba54b8388dc2ea90554c3b6b1d771.m3u8
-#EXTINF:-1 group-title="Kids",24/7 Scooby-Doo Mix
+#EXTINF:-1 group-title="Cartoon Retro",24/7 Scooby-Doo Mix
 https://ch.iptvmate.net/aa745c6d792e91444fd15d393af78c5d.m3u8
-#EXTINF:-1 group-title="Kids",24/7 LOONEY TOONS
+#EXTINF:-1 group-title="Cartoon Retro",24/7 LOONEY TOONS
 https://ch.iptvmate.net/00364c28697172e98d0e05e0fd93a1f7.m3u8
-#EXTINF:-1 group-title="Kids",24/7 TRANSFORMERS - CYBERTRON
+#EXTINF:-1 group-title="Cartoon Retro",24/7 TRANSFORMERS - CYBERTRON
 https://ch.iptvmate.net/86c22b8b22eca3fed9906400ec6bbea5.m3u8
-#EXTINF:-1 group-title="Kids",24/7 TRANSFORMERS - ENERGON
+#EXTINF:-1 group-title="Cartoon Retro",24/7 TRANSFORMERS - ENERGON
 https://ch.iptvmate.net/9a2a362c8ee3d307cd53086a9ee35533.m3u8
-#EXTINF:-1 group-title="Kids",24/7 TRANSFORMERS - GENERATION 1
+#EXTINF:-1 group-title="Cartoon Retro",24/7 TRANSFORMERS - GENERATION 1
 https://ch.iptvmate.net/cf934ce12ffa23915c255b8bcbb80a57.m3u8
 #EXTINF:-1 group-title="Kids",USA:Nickelodeon
 https://ch.iptvmate.net/87b33f59de0f35a576656e1a5aa7c2a5.m3u8
@@ -4047,37 +4047,37 @@ https://ch.iptvmate.net/32c8e12708f5f4fac4787933dffc1f5f.m3u8
 https://ch.iptvmate.net/e083ba5ae5975b205def7e2825d19f73.m3u8
 #EXTINF:-1 group-title="Kids",*****RETRO TV SHOWS*****
 https://ch.iptvmate.net/b15a90c3704e9d268f244796db3c5c9a.m3u8
-#EXTINF:-1 group-title="Kids",247-TMNT
+#EXTINF:-1 group-title="Cartoon Retro",247-TMNT
 https://ch.iptvmate.net/aade5d79b0eaa9c34ba0f17c72ddf3f6.m3u8
-#EXTINF:-1 group-title="Kids",247-POKEMON
+#EXTINF:-1 group-title="Cartoon Retro",247-POKEMON
 https://ch.iptvmate.net/542ee8409c9453a41933cdc2a527ecad.m3u8
-#EXTINF:-1 group-title="Kids",247-POPEYE
+#EXTINF:-1 group-title="Cartoon Retro",247-POPEYE
 https://ch.iptvmate.net/ee8b2b97e74fd56a5462e767334bb67f.m3u8
-#EXTINF:-1 group-title="Kids",247-SPIDERMAN
+#EXTINF:-1 group-title="Cartoon Retro",247-SPIDERMAN
 https://ch.iptvmate.net/9eb88f4757cbd9441ab5f5a058c6747d.m3u8
-#EXTINF:-1 group-title="Kids",247-SPONGEBOB
+#EXTINF:-1 group-title="Cartoon Retro",247-SPONGEBOB
 https://ch.iptvmate.net/c0c9d6ee92931a62e50f31e9dfe1e352.m3u8
-#EXTINF:-1 group-title="Kids",247-THE JETSONS
+#EXTINF:-1 group-title="Cartoon Retro",247-THE JETSONS
 https://ch.iptvmate.net/267242fed5d6adf194ebe2bc7580c56e.m3u8
-#EXTINF:-1 group-title="Kids",247-BATMAN
+#EXTINF:-1 group-title="Cartoon Retro",247-BATMAN
 https://ch.iptvmate.net/68008c6f572507471b3a12f6bf54f5a4.m3u8
-#EXTINF:-1 group-title="Kids",247-DEXTERS LABORATORY
+#EXTINF:-1 group-title="Cartoon Retro",247-DEXTERS LABORATORY
 https://ch.iptvmate.net/ea6fbdbfa2b84ba419582506dd27ee13.m3u8
-#EXTINF:-1 group-title="Kids",247-DRAGON BALL Z (1)
+#EXTINF:-1 group-title="Cartoon Retro",247-DRAGON BALL Z (1)
 https://ch.iptvmate.net/e6975f0c9dc3399c10cae9e31fc7f0b6.m3u8
-#EXTINF:-1 group-title="Kids",247-FLINTSTONES
+#EXTINF:-1 group-title="Cartoon Retro",247-FLINTSTONES
 https://ch.iptvmate.net/06dda55d6c002bf021c089f0068cf2da.m3u8
 #EXTINF:-1 group-title="Kids",PBS KIDS - NEW
 https://ch.iptvmate.net/1d2b502ea077733dd25ed76fcd620f02.m3u8
-#EXTINF:-1 group-title="Kids",SONIC BOOM 24x7 (NEW)
+#EXTINF:-1 group-title="Cartoon Retro",SONIC BOOM 24x7 (NEW)
 https://ch.iptvmate.net/b2a666a11f7c771af3fad43f471ff91f.m3u8
-#EXTINF:-1 group-title="Kids",TRANSFORMER - RETRO 24x7 (NEW)
+#EXTINF:-1 group-title="Cartoon Retro",TRANSFORMER - RETRO 24x7 (NEW)
 https://ch.iptvmate.net/1da080134c46b7e5a240315cb04c7a4c.m3u8
 #EXTINF:-1 group-title="Kids",DISNEY XD HD
 https://ch.iptvmate.net/4cdb0061c5de9dcb8ccd321367747a34.m3u8
-#EXTINF:-1 group-title="Kids",SPIDERMAN 24x7 (NEW)
+#EXTINF:-1 group-title="Cartoon Retro",SPIDERMAN 24x7 (NEW)
 https://ch.iptvmate.net/f41464bfca12577b756d92854d4f5f32.m3u8
-#EXTINF:-1 group-title="Kids",BATMAN THE ANIMATED SERIES 24x7
+#EXTINF:-1 group-title="Cartoon Retro",BATMAN THE ANIMATED SERIES 24x7
 https://ch.iptvmate.net/dbfa6118d2e1a207b701b25e959d64b9.m3u8
 #EXTINF:-1 group-title="Kids",TOONAMI HD
 https://ch.iptvmate.net/fb0160a24d4451e35de9e22f0a366e32.m3u8
@@ -4177,7 +4177,7 @@ https://183.giatvcdn.com/giatv/giatv-Retrotoonstv/Retrotoonstv/playlist.m3u8
 http://146.19.49.197:81/live/animextv_hi/index.m3u8
 #EXTINF:-1 group-title="Kids" tvg-logo="https://i.imgur.com/sDTp6BD.png",RetroX TV
 https://183.giatvcdn.com/giatvplayout7/giatv-209163/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Kids" tvg-logo="https://gia.tv/streams/logo/209173.jpg?1796085257",Dragon Ball 24/7
+#EXTINF:-1 group-title="Cartoon Retro" tvg-logo="https://gia.tv/streams/logo/209173.jpg?1796085257",Dragon Ball 24/7
 # https://183.giatvcdn.com/giatv/giatv-dball/dball/chunks.m3u8
 https://183.giatvcdn.com/giatv/giatv-dball/dball/playlist.m3u8
 #EXTINF:-1 tvg-chno="1772" tvg-name="Toony Planet" tvg-logo="http://accio.its-newid.net/channel/newid_383/lg_channels/img/channel_logo/default/channel_logo.png" group-title="Kids",Toony Planet
